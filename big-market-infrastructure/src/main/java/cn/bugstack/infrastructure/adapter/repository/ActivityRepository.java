@@ -32,7 +32,7 @@ import java.util.List;
 import java.util.concurrent.TimeUnit;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 活动仓储服务
  * @create 2024-03-16 11:03
  */

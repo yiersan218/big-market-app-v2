@@ -5,7 +5,7 @@ import lombok.Data;
 import java.io.Serializable;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖请求参数
  * @create 2024-02-14 17:26
  */

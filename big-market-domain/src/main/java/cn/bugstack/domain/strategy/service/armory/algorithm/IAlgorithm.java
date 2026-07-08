@@ -6,7 +6,7 @@ import java.math.BigDecimal;
 import java.util.List;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖算法
  * @create 2024-08-24 13:02
  */

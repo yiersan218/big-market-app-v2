@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.concurrent.CountDownLatch;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖活动服务测试
  * @create 2024-04-20 11:02
  */
@@ -76,7 +76,7 @@ public class RaffleActivityControllerTest {
 
     @Test
     public void test_calendarSignRebate() throws InterruptedException {
-        Response<Boolean> response = raffleActivityService.calendarSignRebate("xiaofuge");
+        Response<Boolean> response = raffleActivityService.calendarSignRebate("yiersan218");
         log.info("测试结果：{}", JSON.toJSONString(response));
 
         // 让程序挺住方便测试，也可以去掉
@@ -85,7 +85,7 @@ public class RaffleActivityControllerTest {
 
     @Test
     public void test_isCalendarSignRebate() {
-        Response<Boolean> response = raffleActivityService.isCalendarSignRebate("xiaofuge");
+        Response<Boolean> response = raffleActivityService.isCalendarSignRebate("yiersan218");
         log.info("测试结果：{}", JSON.toJSONString(response));
     }
 
@@ -93,7 +93,7 @@ public class RaffleActivityControllerTest {
     public void test_queryUserActivityAccount() {
         UserActivityAccountRequestDTO request = new UserActivityAccountRequestDTO();
         request.setActivityId(100301L);
-        request.setUserId("xiaofuge");
+        request.setUserId("yiersan218");
 
         // 查询数据
         Response<UserActivityAccountResponseDTO> response = raffleActivityService.queryUserActivityAccount(request);
@@ -112,7 +112,7 @@ public class RaffleActivityControllerTest {
 
     @Test
     public void test_queryUserCreditAccount() {
-        String request = "xiaofuge";
+        String request = "yiersan218";
         Response<BigDecimal> response = raffleActivityService.queryUserCreditAccount(request);
         log.info("请求参数：{}", JSON.toJSONString(request));
         log.info("测试结果：{}", JSON.toJSONString(response));
@@ -121,7 +121,7 @@ public class RaffleActivityControllerTest {
     @Test
     public void test_creditPayExchangeSku() throws InterruptedException {
         SkuProductShopCartRequestDTO request = new SkuProductShopCartRequestDTO();
-        request.setUserId("xiaofuge");
+        request.setUserId("yiersan218");
         request.setSku(9014L);
         Response<Boolean> response = raffleActivityService.creditPayExchangeSku(request);
         log.info("请求参数：{}", JSON.toJSONString(request));

@@ -6,7 +6,7 @@ import lombok.extern.slf4j.Slf4j;
 import org.junit.Test;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 功能测试
  * @create 2023-12-23 11:39
  */
@@ -23,7 +23,7 @@ public class ApiTest {
     @Test
     public void test() {
         RaffleAwardListRequestDTO requestDTO = new RaffleAwardListRequestDTO();
-        requestDTO.setUserId("xiaofuge");
+        requestDTO.setUserId("yiersan218");
         requestDTO.setActivityId(100301L);
         log.info(JSON.toJSONString(requestDTO));
     }

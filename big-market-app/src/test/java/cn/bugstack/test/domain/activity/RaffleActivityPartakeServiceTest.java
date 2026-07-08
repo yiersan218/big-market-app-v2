@@ -13,7 +13,7 @@ import org.springframework.test.context.junit4.SpringRunner;
 import javax.annotation.Resource;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖活动订单单测
  * @create 2024-03-16 11:51
  */
@@ -29,7 +29,7 @@ public class RaffleActivityPartakeServiceTest {
     public void test_createOrder() {
         // 请求参数
         PartakeRaffleActivityEntity partakeRaffleActivityEntity = new PartakeRaffleActivityEntity();
-        partakeRaffleActivityEntity.setUserId("xiaofuge");
+        partakeRaffleActivityEntity.setUserId("yiersan218");
         partakeRaffleActivityEntity.setActivityId(100301L);
         // 调用接口
         UserRaffleOrderEntity userRaffleOrder = raffleActivityPartakeService.createOrder(partakeRaffleActivityEntity);

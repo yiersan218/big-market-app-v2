@@ -8,7 +8,7 @@ import lombok.Getter;
 import java.util.Date;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 用户抽奖订单表值对象
  * @create 2024-09-21 10:11
  */

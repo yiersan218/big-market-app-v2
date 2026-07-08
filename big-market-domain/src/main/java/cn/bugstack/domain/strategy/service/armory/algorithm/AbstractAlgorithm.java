@@ -12,7 +12,7 @@ import java.security.SecureRandom;
 import java.util.List;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖算法抽象类
  * @create 2024-08-24 13:04
  */

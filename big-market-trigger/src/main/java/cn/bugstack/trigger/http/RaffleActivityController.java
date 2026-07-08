@@ -48,7 +48,7 @@ import java.util.Date;
 import java.util.List;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖活动服务 注意；在不引用 application/case 层的时候，就需要让接口实现层来做领域的串联。一些较大规模的系统，需要加入 case 层。
  * @create 2024-04-13 09:42
  */
@@ -115,7 +115,7 @@ public class RaffleActivityController implements IRaffleActivityService {
      * @return 装配结果
      * <p>
      * 接口：<a href="http://localhost:8091/api/v1/raffle/activity/armory">/api/v1/raffle/activity/armory</a>
-     * 入参：{"activityId":100001,"userId":"xiaofuge"}
+     * 入参：{"activityId":100001,"userId":"yiersan218"}
      * <p>
      * curl --request GET \
      * --url 'http://localhost:8091/api/v1/raffle/activity/armory?activityId=100301'
@@ -187,13 +187,13 @@ public class RaffleActivityController implements IRaffleActivityService {
      * @return 抽奖结果
      * <p>
      * 接口：<a href="http://localhost:8091/api/v1/raffle/activity/draw">/api/v1/raffle/activity/draw</a>
-     * 入参：{"activityId":100001,"userId":"xiaofuge"}
+     * 入参：{"activityId":100001,"userId":"yiersan218"}
      * <p>
      * curl --request POST \
      * --url http://localhost:8091/api/v1/raffle/activity/draw \
      * --header 'content-type: application/json' \
      * --data '{
-     * "userId":"xiaofuge",
+     * "userId":"yiersan218",
      * "activityId": 100301
      * }'
      * 限流配置
@@ -333,9 +333,9 @@ public class RaffleActivityController implements IRaffleActivityService {
      * @return 签到返利结果
      * <p>
      * 接口：<a href="http://localhost:8091/api/v1/raffle/activity/calendar_sign_rebate">/api/v1/raffle/activity/calendar_sign_rebate</a>
-     * 入参：xiaofuge
+     * 入参：yiersan218
      * <p>
-     * curl -X POST http://localhost:8091/api/v1/raffle/activity/calendar_sign_rebate -d "userId=xiaofuge" -H "Content-Type: application/x-www-form-urlencoded"
+     * curl -X POST http://localhost:8091/api/v1/raffle/activity/calendar_sign_rebate -d "userId=yiersan218" -H "Content-Type: application/x-www-form-urlencoded"
      */
     @RequestMapping(value = "calendar_sign_rebate", method = RequestMethod.POST)
     @Override
@@ -403,7 +403,7 @@ public class RaffleActivityController implements IRaffleActivityService {
     /**
      * 判断是否签到接口
      * <p>
-     * curl -X POST http://localhost:8091/api/v1/raffle/activity/is_calendar_sign_rebate -d "userId=xiaofuge" -H "Content-Type: application/x-www-form-urlencoded"
+     * curl -X POST http://localhost:8091/api/v1/raffle/activity/is_calendar_sign_rebate -d "userId=yiersan218" -H "Content-Type: application/x-www-form-urlencoded"
      */
     @RequestMapping(value = "is_calendar_sign_rebate", method = RequestMethod.POST)
     @Override
@@ -468,7 +468,7 @@ public class RaffleActivityController implements IRaffleActivityService {
      * --url http://localhost:8091/api/v1/raffle/activity/query_user_activity_account \
      * --header 'content-type: application/json' \
      * --data '{
-     * "userId":"xiaofuge",
+     * "userId":"yiersan218",
      * "activityId": 100301
      * }'
      */

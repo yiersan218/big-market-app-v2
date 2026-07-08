@@ -27,7 +27,7 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 营销抽奖服务
  * @create 2024-02-14 09:21
  */
@@ -116,7 +116,7 @@ public class RaffleStrategyController implements IRaffleStrategyService {
      * <a href="http://localhost:8091/api/v1/raffle/strategy/query_raffle_award_list">/api/v1/raffle/strategy/query_raffle_award_list</a>
      * 请求参数 raw json
      *
-     * @param request {"activityId":100301,"userId":"xiaofuge"}
+     * @param request {"activityId":100301,"userId":"yiersan218"}
      * @return 奖品列表
      */
     @RequestMapping(value = "query_raffle_award_list", method = RequestMethod.POST)
@@ -176,7 +176,7 @@ public class RaffleStrategyController implements IRaffleStrategyService {
      * --url http://localhost:8091/api/v1/raffle/strategy/query_raffle_strategy_rule_weight \
      * --header 'content-type: application/json' \
      * --data '{
-     * "userId":"xiaofuge",
+     * "userId":"yiersan218",
      * "activityId": 100301
      * }'
      */

@@ -16,7 +16,7 @@ import org.springframework.test.util.ReflectionTestUtils;
 import javax.annotation.Resource;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖责任链测试，验证不同的规则走不同的责任链
  * @create 2024-01-20 11:20
  */
@@ -53,14 +53,14 @@ public class LogicChainTest {
         ReflectionTestUtils.setField(ruleWeightLogicChain, "userScore", 4900L);
 
         ILogicChain logicChain = defaultChainFactory.openLogicChain(100001L);
-        DefaultChainFactory.StrategyAwardVO strategyAwardVO = logicChain.logic("xiaofuge", 100001L);
+        DefaultChainFactory.StrategyAwardVO strategyAwardVO = logicChain.logic("yiersan218", 100001L);
         log.info("测试结果：{}", JSON.toJSONString(strategyAwardVO));
     }
 
     @Test
     public void test_LogicChain_rule_default() {
         ILogicChain logicChain = defaultChainFactory.openLogicChain(100001L);
-        DefaultChainFactory.StrategyAwardVO strategyAwardVO = logicChain.logic("xiaofuge", 100001L);
+        DefaultChainFactory.StrategyAwardVO strategyAwardVO = logicChain.logic("yiersan218", 100001L);
         log.info("测试结果：{}", JSON.toJSONString(strategyAwardVO));
     }
 

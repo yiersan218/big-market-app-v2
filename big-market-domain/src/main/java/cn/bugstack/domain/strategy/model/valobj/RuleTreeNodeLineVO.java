@@ -6,7 +6,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 规则树节点指向线对象。用于衔接 from->to 节点链路关系
  * @create 2024-01-27 10:49
  */

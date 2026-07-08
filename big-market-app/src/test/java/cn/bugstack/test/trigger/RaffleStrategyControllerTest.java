@@ -14,7 +14,7 @@ import javax.annotation.Resource;
 import java.util.List;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 营销抽奖服务测试
  * @create 2024-04-20 10:41
  */
@@ -29,7 +29,7 @@ public class RaffleStrategyControllerTest {
     @Test
     public void test_queryRaffleAwardList() {
         RaffleAwardListRequestDTO request = new RaffleAwardListRequestDTO();
-        request.setUserId("xiaofuge");
+        request.setUserId("yiersan218");
         request.setActivityId(100301L);
         Response<List<RaffleAwardListResponseDTO>> response = raffleStrategyService.queryRaffleAwardList(request);
 
@@ -40,7 +40,7 @@ public class RaffleStrategyControllerTest {
     @Test
     public void test_queryRaffleStrategyRuleWeight() {
         RaffleStrategyRuleWeightRequestDTO request = new RaffleStrategyRuleWeightRequestDTO();
-        request.setUserId("xiaofuge");
+        request.setUserId("yiersan218");
         request.setActivityId(100301L);
 
         Response<List<RaffleStrategyRuleWeightResponseDTO>> response = raffleStrategyService.queryRaffleStrategyRuleWeight(request);

@@ -16,7 +16,7 @@ import java.util.Date;
 import java.util.List;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖活动订单测试
  * @create 2024-03-09 10:51
  */
@@ -50,7 +50,7 @@ public class RaffleActivityOrderDaoTest {
     @Test
     public void test_insert() {
         RaffleActivityOrder raffleActivityOrder = new RaffleActivityOrder();
-        raffleActivityOrder.setUserId("xiaofuge");
+        raffleActivityOrder.setUserId("yiersan218");
         raffleActivityOrder.setActivityId(100301L);
         raffleActivityOrder.setActivityName("测试活动");
         raffleActivityOrder.setStrategyId(100006L);
@@ -63,7 +63,7 @@ public class RaffleActivityOrderDaoTest {
 
     @Test
     public void test_queryRaffleActivityOrderByUserId() {
-        String userId = "xiaofuge";
+        String userId = "yiersan218";
         List<RaffleActivityOrder> raffleActivityOrders = raffleActivityOrderDao.queryRaffleActivityOrderByUserId(userId);
         log.info("测试结果：{}", JSON.toJSONString(raffleActivityOrders));
     }

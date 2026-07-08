@@ -16,7 +16,7 @@ import java.util.Date;
 import java.util.concurrent.CountDownLatch;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 奖品服务测试
  * @create 2024-04-06 11:27
  */
@@ -35,7 +35,7 @@ public class AwardServiceTest {
     public void test_saveUserAwardRecord() throws InterruptedException {
         for (int i = 0; i < 100; i++) {
             UserAwardRecordEntity userAwardRecordEntity = new UserAwardRecordEntity();
-            userAwardRecordEntity.setUserId("xiaofuge");
+            userAwardRecordEntity.setUserId("yiersan218");
             userAwardRecordEntity.setActivityId(100301L);
             userAwardRecordEntity.setStrategyId(100006L);
             userAwardRecordEntity.setOrderId(RandomStringUtils.randomNumeric(12));
@@ -53,7 +53,7 @@ public class AwardServiceTest {
     @Test
     public void test_distributeAward() throws Exception {
         DistributeAwardEntity distributeAwardEntity = new DistributeAwardEntity();
-        distributeAwardEntity.setUserId("xiaofuge");
+        distributeAwardEntity.setUserId("yiersan218");
         distributeAwardEntity.setOrderId("690124733440");
         distributeAwardEntity.setAwardId(101);
         distributeAwardEntity.setAwardConfig("0.01,1"); // 0.01,1 黑名单指定积分值

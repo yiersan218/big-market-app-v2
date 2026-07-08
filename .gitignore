@@ -36,8 +36,21 @@ build/
 
 ### Mac OS ###
 .DS_Store
+
+### Runtime data ###
 /data/
-/.idea/
-/docs/dev-ops/log/
 /big-market-app/data/
+/docs/dev-ops/log/
+
+### Local secrets ###
+.env
+.env.*
+*.local
+
+### Logs ###
+*.log
+*.log.*
+
+### Local tools ###
+/.idea/
 /push_all_branches.sh

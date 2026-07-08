@@ -11,7 +11,7 @@ import org.springframework.test.context.junit4.SpringRunner;
 import javax.annotation.Resource;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 活动日账户DAO
  * @create 2024-04-20 10:15
  */
@@ -27,7 +27,7 @@ public class RaffleActivityAccountDayDaoTest {
     public void test_queryRaffleActivityAccountDayPartakeCount() {
         RaffleActivityAccountDay raffleActivityAccountDay = new RaffleActivityAccountDay();
         raffleActivityAccountDay.setActivityId(100301L);
-        raffleActivityAccountDay.setUserId("xiaofuge");
+        raffleActivityAccountDay.setUserId("yiersan218");
         raffleActivityAccountDay.setDay(raffleActivityAccountDay.currentDay());
         Integer dayPartakeCount = raffleActivityAccountDayDao.queryRaffleActivityAccountDayPartakeCount(raffleActivityAccountDay);
         log.info("测试结果:{}", dayPartakeCount);

@@ -5,7 +5,7 @@ import lombok.Data;
 import java.io.Serializable;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖策略规则，权重配置，查询N次抽奖可解锁奖品范围，请求对象
  * @create 2024-05-03 09:35
  */

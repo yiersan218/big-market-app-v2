@@ -5,7 +5,7 @@ import cn.bugstack.trigger.api.request.Request;
 import cn.bugstack.trigger.api.response.Response;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 返利服务
  * @create 2024-10-20 13:38
  */

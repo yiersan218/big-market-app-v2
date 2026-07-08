@@ -17,7 +17,7 @@ import java.util.List;
 import java.util.concurrent.CountDownLatch;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 行为返利单测
  * @create 2024-04-30 17:53
  */
@@ -40,7 +40,7 @@ public class BehaviorRebateServiceTest {
     @Test
     public void test_createOrder() throws InterruptedException {
         BehaviorEntity behaviorEntity = new BehaviorEntity();
-        behaviorEntity.setUserId("xiaofuge");
+        behaviorEntity.setUserId("yiersan218");
         behaviorEntity.setBehaviorTypeVO(BehaviorTypeVO.SIGN);
         // 重复的 OutBusinessNo 会报错唯一索引冲突，这也是保证幂等的手段，确保不会多记账
         behaviorEntity.setOutBusinessNo("20240601006");

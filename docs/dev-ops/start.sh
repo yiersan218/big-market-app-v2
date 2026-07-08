@@ -1,5 +1,5 @@
 CONTAINER_NAME=big-market
-IMAGE_NAME=fuzhengwei/big-market-app:1.0
+IMAGE_NAME=yiersan218/big-market-app:1.0
 PORT=8091
 
 echo "容器部署开始 ${CONTAINER_NAME}"

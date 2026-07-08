@@ -7,7 +7,7 @@ import cn.bugstack.domain.activity.service.quota.policy.ITradePolicy;
 import org.springframework.stereotype.Service;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 积分兑换，支付类订单
  * @create 2024-06-08 18:12
  */

@@ -13,7 +13,7 @@ import javax.annotation.Resource;
 import java.util.Date;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 兜底奖励节点
  * @create 2024-01-27 11:23
  */

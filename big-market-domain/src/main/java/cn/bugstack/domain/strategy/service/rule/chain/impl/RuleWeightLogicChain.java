@@ -15,7 +15,7 @@ import javax.annotation.Resource;
 import java.util.*;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 权重抽奖责任链
  * @create 2024-01-20 10:38
  */

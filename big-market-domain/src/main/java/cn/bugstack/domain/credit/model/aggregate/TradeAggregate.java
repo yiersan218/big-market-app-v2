@@ -17,7 +17,7 @@ import org.apache.commons.lang3.RandomStringUtils;
 import java.math.BigDecimal;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 交易聚合对象
  * @create 2024-06-01 09:48
  */

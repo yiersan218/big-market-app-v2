@@ -28,7 +28,7 @@ import java.util.concurrent.CountDownLatch;
 import java.util.concurrent.TimeUnit;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 抽奖策略测试
  * @create 2024-01-06 13:28
  */
@@ -65,7 +65,7 @@ public class RaffleStrategyTest {
     public void test_performRaffle() throws InterruptedException {
         for (int i = 0; i < 1; i++) {
             RaffleFactorEntity raffleFactorEntity = RaffleFactorEntity.builder()
-                    .userId("xiaofuge")
+                    .userId("yiersan218")
                     .strategyId(100006L)
                     .build();
 
@@ -99,7 +99,7 @@ public class RaffleStrategyTest {
     @Test
     public void test_raffle_center_rule_lock() {
         RaffleFactorEntity raffleFactorEntity = RaffleFactorEntity.builder()
-                .userId("xiaofuge")
+                .userId("yiersan218")
                 .strategyId(100003L)
                 .build();
 

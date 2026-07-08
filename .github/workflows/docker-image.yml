@@ -52,19 +52,19 @@ jobs:
           file: ./big-market-app/Dockerfile
           # 所需要的体系结构，可以在 Available platforms 步骤中获取所有的可用架构 https://docs.docker.com/build/building/multi-platform/
           platforms: linux/amd64
-          # 镜像推送时间
+          # 镜像推送时�?
           push: ${{ github.event_name != 'pull_request' }}
-          # 给清单打上多个标签
+          # 给清单打上多个标�?
           tags: |
-            fuzhengwei/big-market-app:${{ env.IMAGE_VERSION }}
-            fuzhengwei/big-market-app:latest    
+            yiersan218/big-market-app:${{ env.IMAGE_VERSION }}
+            yiersan218/big-market-app:latest
 
       - name: Tag image for Alibaba Cloud
         run: |
-          docker tag fuzhengwei/big-market-app:${{ env.IMAGE_VERSION }} registry.cn-hangzhou.aliyuncs.com/fuzhengwei/big-market-app:${{ env.IMAGE_VERSION }}
-          docker tag fuzhengwei/big-market-app:latest registry.cn-hangzhou.aliyuncs.com/fuzhengwei/big-market-app:latest
+          docker tag yiersan218/big-market-app:${{ env.IMAGE_VERSION }} registry.cn-hangzhou.aliyuncs.com/yiersan218/big-market-app:${{ env.IMAGE_VERSION }}
+          docker tag yiersan218/big-market-app:latest registry.cn-hangzhou.aliyuncs.com/yiersan218/big-market-app:latest
 
       - name: Push to Alibaba Cloud Container Registry
         run: |
-          docker push registry.cn-hangzhou.aliyuncs.com/fuzhengwei/big-market-app:${{ env.IMAGE_VERSION }}
-          docker push registry.cn-hangzhou.aliyuncs.com/fuzhengwei/big-market-app:latest
+          docker push registry.cn-hangzhou.aliyuncs.com/yiersan218/big-market-app:${{ env.IMAGE_VERSION }}
+          docker push registry.cn-hangzhou.aliyuncs.com/yiersan218/big-market-app:latest

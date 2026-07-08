@@ -3,7 +3,7 @@ package cn.bugstack.domain.task.model.entity;
 import lombok.Data;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 任务实体对象
  * @create 2024-04-06 10:49
  */

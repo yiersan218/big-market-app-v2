@@ -23,7 +23,7 @@ import javax.annotation.Resource;
 import java.math.BigDecimal;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description 监听；行为返利消息
  * @create 2024-05-01 13:58
  */

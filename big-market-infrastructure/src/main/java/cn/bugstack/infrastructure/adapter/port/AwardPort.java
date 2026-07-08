@@ -16,7 +16,7 @@ import retrofit2.Call;
 import javax.annotation.Resource;
 
 /**
- * @author Fuzhengwei bugstack.cn @小傅哥
+ * @author yiersan218
  * @description
  * @create 2024-10-06 11:46
  */
